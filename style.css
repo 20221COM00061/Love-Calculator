@@ -1,0 +1,72 @@
+.bg-img{
+    opacity: 70%;
+    height: 100vh;
+    width: 100%;
+    z-index: -1;
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+body{
+    margin: 0;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 1fr 2fr;
+    height: 1vh;
+    width: 100%;
+    z-index: 1;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.top{
+    text-align: center;
+    padding-top: 10px;
+}
+
+.find{
+    height: 150px;
+    border-radius: 50%;
+}
+
+#logo{
+    height: 150px;
+    border-radius: 35px;
+}
+
+.center{
+    grid-area: 2/2/3/3;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+#score{
+    font-family: "Rubik Doodle Shadow", system-ui;
+    font-size: 4rem;
+    color: rgb(0, 0, 0);
+    border-radius: 30%;
+    margin: 10px 0px;
+}
+
+#bottom-img{
+    height: 150px;
+    border-radius: 25px;
+}
+
+#btn{
+    margin-top: 15px;
+    border-radius: 20px;
+    padding: 5px;
+    cursor:pointer;
+    background-color: #46ff8b;
+    width: 150px;
+    border: none;
+    box-shadow:0 8px 16px 0 rgba(0,0,0,0.6)
+}
