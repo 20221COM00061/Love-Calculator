@@ -25,11 +25,9 @@ document.getElementById("btn").addEventListener("click", function ()
         audioPath = "./audio/prabhas-80-100.mp3";
     }
     var audio = new Audio(audioPath);
-    setTimeout(function (){
-        document.getElementById("find1").setAttribute("src", top);
+    document.getElementById("find1").setAttribute("src", top);
     document.getElementById("find2").setAttribute("src", top);
     document.getElementById("bottom-img").setAttribute("src", bottom);
-    }, 1000);
     audio.play();
 
 });
