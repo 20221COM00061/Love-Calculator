@@ -8,6 +8,7 @@ document.getElementById("btn").addEventListener("click", function ()
     var bottom;
     var audioPath;
     if(count === 1){
+    document.getElementById("btn").innerHTML = "RE CHECK";
     document.getElementById("score").innerHTML = n + "%";
     if(n <= 40)
     {
