@@ -1,10 +1,13 @@
 var n = Math.floor(Math.random() * 100) + 1;
+var count = 0;
 
 document.getElementById("btn").addEventListener("click", function ()
 {
+    count++;
     var top;
     var bottom;
     var audioPath;
+    if(count === 1){
     document.getElementById("score").innerHTML = n + "%";
     if(n <= 40)
     {
@@ -29,6 +32,9 @@ document.getElementById("btn").addEventListener("click", function ()
     document.getElementById("find2").setAttribute("src", top);
     document.getElementById("bottom-img").setAttribute("src", bottom);
     audio.play();
-
+    }
+    else{
+        location.reload();
+    }
 });
 
