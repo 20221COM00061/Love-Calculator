@@ -4,7 +4,7 @@ var count = 0;
 document.getElementById("btn").addEventListener("click", function ()
 {
     count++;
-    var top;
+    var top; 
     var bottom;
     var audioPath;
     if(count === 1){
